@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" font-family="Inter, Arial, sans-serif" font-size="15">
+  <rect width="1100" height="430" fill="#FCFCFA"/>
+  <text x="20" y="32" font-size="19" font-weight="700" fill="#16202E">Calcul d’une tête de classe k (équations 3 à 6 de l’article)</text>
+
+  <!-- Jetons -->
+  <rect x="20" y="70" width="150" height="230" fill="#ECEFF4" stroke="#B4BBC6"/>
+  <text x="95" y="95" text-anchor="middle" font-weight="700" fill="#16202E">Sortie du LLM</text>
+  <text x="95" y="118" text-anchor="middle" fill="#4A5568">un vecteur par jeton</text>
+  <text x="95" y="155" text-anchor="middle" fill="#16202E">h₁</text>
+  <text x="95" y="185" text-anchor="middle" fill="#16202E">h₂</text>
+  <text x="95" y="215" text-anchor="middle" fill="#16202E">…</text>
+  <text x="95" y="245" text-anchor="middle" fill="#16202E">h_T</text>
+  <text x="95" y="285" text-anchor="middle" font-size="13" fill="#4A5568">(remplissage masqué)</text>
+
+  <!-- Projection partagée -->
+  <line x1="170" y1="185" x2="205" y2="185" stroke="#6B7686" stroke-width="2"/>
+  <polygon points="205,179 215,185 205,191" fill="#6B7686"/>
+  <rect x="218" y="130" width="175" height="110" fill="#FCFCFA" stroke="#6B7686"/>
+  <text x="305" y="160" text-anchor="middle" font-weight="700" fill="#16202E">Projection partagée</text>
+  <text x="305" y="190" text-anchor="middle" font-size="13.5" fill="#16202E">u_t = tanh(W_h h_t + b_h)</text>
+  <text x="305" y="220" text-anchor="middle" font-size="13" fill="#4A5568">mêmes poids pour les 7 têtes</text>
+
+  <!-- Score avec le prototype -->
+  <line x1="393" y1="185" x2="428" y2="185" stroke="#6B7686" stroke-width="2"/>
+  <polygon points="428,179 438,185 428,191" fill="#6B7686"/>
+  <rect x="441" y="130" width="170" height="110" fill="#2D5BD3"/>
+  <text x="526" y="160" text-anchor="middle" font-weight="700" fill="#FCFCFA">Score par jeton</text>
+  <text x="526" y="190" text-anchor="middle" fill="#FCFCFA">e_t^k = p_kᵀ u_t</text>
+  <text x="526" y="220" text-anchor="middle" font-size="13" fill="#DCE5FA">p_k : prototype appris</text>
+  <text x="526" y="122" text-anchor="middle" font-size="13" fill="#2D5BD3">propre à la classe k</text>
+
+  <!-- Softmax -->
+  <line x1="611" y1="185" x2="646" y2="185" stroke="#6B7686" stroke-width="2"/>
+  <polygon points="646,179 656,185 646,191" fill="#6B7686"/>
+  <rect x="659" y="130" width="175" height="110" fill="#FCFCFA" stroke="#6B7686"/>
+  <text x="746" y="160" text-anchor="middle" font-weight="700" fill="#16202E">Softmax sur les jetons</text>
+  <text x="746" y="190" text-anchor="middle" font-size="13.5" fill="#16202E">α_t^k ; Σ_t α_t^k = 1</text>
+  <text x="746" y="220" text-anchor="middle" font-size="13" fill="#4A5568">poids nul sur le remplissage</text>
+
+  <!-- Somme pondérée -->
+  <line x1="834" y1="185" x2="869" y2="185" stroke="#6B7686" stroke-width="2"/>
+  <polygon points="869,179 879,185 869,191" fill="#6B7686"/>
+  <rect x="882" y="130" width="200" height="110" fill="#FCFCFA" stroke="#6B7686"/>
+  <text x="982" y="160" text-anchor="middle" font-weight="700" fill="#16202E">Résumé de la classe k</text>
+  <text x="982" y="190" text-anchor="middle" fill="#16202E">c_k = Σ_t α_t^k h_t</text>
+  <text x="982" y="220" text-anchor="middle" font-size="13" fill="#4A5568">moyenne pondérée des h_t</text>
+
+  <!-- Suite commune -->
+  <line x1="982" y1="240" x2="982" y2="300" stroke="#6B7686" stroke-width="2"/>
+  <polygon points="976,300 982,310 988,300" fill="#6B7686"/>
+  <rect x="200" y="313" width="882" height="95" fill="#ECEFF4" stroke="#B4BBC6"/>
+  <text x="641" y="343" text-anchor="middle" font-weight="700" fill="#16202E">Ensuite, pour les 7 classes ensemble</text>
+  <text x="641" y="373" text-anchor="middle" fill="#16202E">s = MLP( [c₁ ; c₂ ; … ; c₇] )   →   logits = W_c s + b_c   →   softmax sur les 7 émotions</text>
+  <text x="641" y="398" text-anchor="middle" font-size="13" fill="#4A5568">un seul MLP partagé ; aucune perte propre à chaque tête : tout s’apprend par la perte de classification</text>
+</svg>

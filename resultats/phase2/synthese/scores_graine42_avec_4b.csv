@@ -1,0 +1,11 @@
+modele,variante,acc,f1w,mf1,f1_dis,f1_fear,part_df,part_neu
+gemma-3-270m,reference,41.8,41.0,23.3,3.8,1.6,6.4,53.3
+gemma-3-270m,prototype,55.6,58.2,42.8,18.6,15.9,14.6,36.1
+roberta-base,reference,54.2,49.4,28.4,2.7,3.6,0.4,68.8
+roberta-base,prototype,50.9,53.6,41.1,21.6,14.1,14.7,27.0
+qwen3-0.6b,reference,39.8,40.3,24.2,10.0,5.8,6.1,45.6
+qwen3-0.6b,prototype,57.1,58.9,43.5,21.8,15.6,11.4,37.4
+gemma-3-1b,reference,41.0,41.3,25.5,10.6,5.8,5.8,47.2
+gemma-3-1b,prototype,57.7,59.7,45.0,24.8,19.9,12.1,36.2
+gemma-3-4b,reference,42.6,42.4,25.0,4.9,2.1,3.8,48.4
+gemma-3-4b,prototype,61.8,63.4,48.7,28.3,21.4,10.0,39.1

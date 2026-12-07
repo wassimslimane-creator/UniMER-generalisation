@@ -1,0 +1,4 @@
+nonreg_E0_graine42 : début : 07/12/2026 08:39:02 | fin : 07/12/2026 08:46:05 | durée : 423 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+graine42 : début : 07/12/2026 08:46:05 | fin : 07/12/2026 08:52:50 | durée : 405 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+graine123 : début : 07/12/2026 08:52:51 | fin : 07/12/2026 08:59:49 | durée : 418 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+graine456 : début : 07/12/2026 08:59:49 | fin : 07/12/2026 09:06:39 | durée : 410 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0

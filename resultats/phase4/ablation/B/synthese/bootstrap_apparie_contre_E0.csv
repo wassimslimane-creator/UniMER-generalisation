@@ -1,0 +1,22 @@
+marche,mesure,marche_score,E0,ecart,ic_bas,ic_haut,part_marche_gagne
+B1 contexte 8,exactitude,50.805,55.632,-4.828,-6.36,-3.295,0.0
+B1 contexte 8,f1_pondere,53.835,58.193,-4.358,-5.837,-2.854,0.0
+B1 contexte 8,macro_f1,38.583,42.755,-4.172,-5.76,-2.641,0.0
+B3 format TP,exactitude,56.092,55.632,0.46,-1.034,1.877,0.71
+B3 format TP,f1_pondere,58.517,58.193,0.324,-1.049,1.693,0.686
+B3 format TP,macro_f1,42.802,42.755,0.047,-1.716,1.904,0.507
+B4 pooling moyenne + linéaire,exactitude,48.851,55.632,-6.782,-8.582,-5.019,0.0
+B4 pooling moyenne + linéaire,f1_pondere,52.629,58.193,-5.564,-7.276,-3.951,0.0
+B4 pooling moyenne + linéaire,macro_f1,36.413,42.755,-6.342,-8.331,-4.257,0.0
+B5 sans KL,exactitude,55.172,55.632,-0.46,-1.226,0.269,0.118
+B5 sans KL,f1_pondere,57.761,58.193,-0.432,-1.116,0.248,0.119
+B5 sans KL,macro_f1,42.706,42.755,-0.049,-0.942,0.878,0.455
+B6 sans calendrier,exactitude,54.559,55.632,-1.073,-2.606,0.498,0.071
+B6 sans calendrier,f1_pondere,54.738,58.193,-3.455,-5.105,-1.86,0.0
+B6 sans calendrier,macro_f1,37.895,42.755,-4.86,-6.641,-3.09,0.0
+B7 LoRA du TP,exactitude,54.636,55.632,-0.996,-2.721,0.614,0.112
+B7 LoRA du TP,f1_pondere,56.941,58.193,-1.252,-2.928,0.263,0.053
+B7 LoRA du TP,macro_f1,41.539,42.755,-1.216,-3.201,0.595,0.101
+B8 réglages TP,exactitude,17.395,55.632,-38.238,-40.345,-36.092,0.0
+B8 réglages TP,f1_pondere,21.185,58.193,-37.008,-39.282,-34.782,0.0
+B8 réglages TP,macro_f1,14.152,42.755,-28.603,-30.693,-26.295,0.0

@@ -1,0 +1,17 @@
+# Environnements et caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Poids de modèles, adaptateurs et sauvegardes de reprise (volumineux, non versionnés)
+sauvegardes/
+*.pt
+*.safetensors
+*.bin
+
+# Secrets
+.env
+*.token

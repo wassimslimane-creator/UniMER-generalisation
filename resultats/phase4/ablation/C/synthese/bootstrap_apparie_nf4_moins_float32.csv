@@ -1,0 +1,7 @@
+variante,mesure,NF4,float32,ecart_NF4_moins_float32,ic_bas,ic_haut,part_NF4_gagne,accord_predictions_pct,ecart_moyen_probabilites
+prototype,exactitude,57.2797,57.7011,-0.4215,-1.8391,0.9971,0.267,81.7241,0.0309
+prototype,f1_pondere,59.3759,59.7333,-0.3573,-1.6856,0.9156,0.306,81.7241,0.0309
+prototype,macro_f1,44.6099,45.0047,-0.3948,-2.192,1.1922,0.348,81.7241,0.0309
+reference,exactitude,41.1877,40.9579,0.2299,-1.5335,1.9933,0.603,62.2989,0.093
+reference,f1_pondere,41.3596,41.3151,0.0445,-1.7209,1.7291,0.527,62.2989,0.093
+reference,macro_f1,25.3693,25.5318,-0.1625,-1.8705,1.6566,0.428,62.2989,0.093

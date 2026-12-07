@@ -1,0 +1,6 @@
+configuration,n_phrases,distance_moyenne_entre_tetes,entropie_normalisee
+"Prototypes 270M (800, graine 42)",10,0.068,0.998
+"Prototypes 270M (6 000, graine 42)",10,0.062,0.982
+"Prototypes 270M (complet, graine 42)",10,0.063,0.981
+"Prototypes Gemma-3-1B (6 000, graine 42)",10,0.056,0.983
+"Prototypes Gemma-3-4B (6 000, graine 42)",10,0.044,0.977

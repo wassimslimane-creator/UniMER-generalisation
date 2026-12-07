@@ -1,0 +1,224 @@
+fichier,etape,configuration,variante,graine,jeu_test,n_lignes
+resultats/phase1/predictions/prototype_graine42_test_200.csv,phase 1,800,prototype,42,test_200,200
+resultats/phase1/predictions/prototype_graine42_test_complet.csv,phase 1,800,prototype,42,test_complet,2610
+resultats/phase1/predictions/prototype_graine123_test_200.csv,phase 1,800,prototype,123,test_200,200
+resultats/phase1/predictions/prototype_graine123_test_complet.csv,phase 1,800,prototype,123,test_complet,2610
+resultats/phase1/predictions/prototype_graine456_test_200.csv,phase 1,800,prototype,456,test_200,200
+resultats/phase1/predictions/prototype_graine456_test_complet.csv,phase 1,800,prototype,456,test_complet,2610
+resultats/phase1/predictions/single_graine42_test_200.csv,phase 1,800,single,42,test_200,200
+resultats/phase1/predictions/single_graine42_test_complet.csv,phase 1,800,single,42,test_complet,2610
+resultats/phase1/predictions/single_graine123_test_200.csv,phase 1,800,single,123,test_200,200
+resultats/phase1/predictions/single_graine123_test_complet.csv,phase 1,800,single,123,test_complet,2610
+resultats/phase1/predictions/single_graine456_test_200.csv,phase 1,800,single,456,test_200,200
+resultats/phase1/predictions/single_graine456_test_complet.csv,phase 1,800,single,456,test_complet,2610
+resultats/phase1/predictions/reference_graine-_test_200.csv,phase 1,800,reference,-,test_200,200
+resultats/phase1/predictions/reference_graine-_test_complet.csv,phase 1,800,reference,-,test_complet,2610
+resultats/phase1/mlp/predictions/single_mlp_graine42_test_200.csv,phase 1,800 (une tête + MLP),single_mlp,42,test_200,200
+resultats/phase1/mlp/predictions/single_mlp_graine42_test_complet.csv,phase 1,800 (une tête + MLP),single_mlp,42,test_complet,2610
+resultats/phase1/mlp/predictions/single_mlp_graine123_test_200.csv,phase 1,800 (une tête + MLP),single_mlp,123,test_200,200
+resultats/phase1/mlp/predictions/single_mlp_graine123_test_complet.csv,phase 1,800 (une tête + MLP),single_mlp,123,test_complet,2610
+resultats/phase1/mlp/predictions/single_mlp_graine456_test_200.csv,phase 1,800 (une tête + MLP),single_mlp,456,test_200,200
+resultats/phase1/mlp/predictions/single_mlp_graine456_test_complet.csv,phase 1,800 (une tête + MLP),single_mlp,456,test_complet,2610
+resultats/phase1/mlp/predictions/reference_graine-_test_200.csv,phase 1,800 (une tête + MLP),reference,-,test_200,200
+resultats/phase1/mlp/predictions/reference_graine-_test_complet.csv,phase 1,800 (une tête + MLP),reference,-,test_complet,2610
+resultats/courbe/n3000/predictions/prototype_graine42_test_200.csv,courbe,n3000,prototype,42,test_200,200
+resultats/courbe/n3000/predictions/prototype_graine42_test_complet.csv,courbe,n3000,prototype,42,test_complet,2610
+resultats/courbe/n3000/predictions/single_graine42_test_200.csv,courbe,n3000,single,42,test_200,200
+resultats/courbe/n3000/predictions/single_graine42_test_complet.csv,courbe,n3000,single,42,test_complet,2610
+resultats/courbe/n3000/predictions/reference_graine-_test_200.csv,courbe,n3000,reference,-,test_200,200
+resultats/courbe/n3000/predictions/reference_graine-_test_complet.csv,courbe,n3000,reference,-,test_complet,2610
+resultats/courbe/graine123/n3000/predictions/prototype_graine123_test_200.csv,courbe,n3000,prototype,123,test_200,200
+resultats/courbe/graine123/n3000/predictions/prototype_graine123_test_complet.csv,courbe,n3000,prototype,123,test_complet,2610
+resultats/courbe/graine123/n3000/predictions/single_graine123_test_200.csv,courbe,n3000,single,123,test_200,200
+resultats/courbe/graine123/n3000/predictions/single_graine123_test_complet.csv,courbe,n3000,single,123,test_complet,2610
+resultats/courbe/graine123/n3000/predictions/reference_graine-_test_200.csv,courbe,n3000,reference,-,test_200,200
+resultats/courbe/graine123/n3000/predictions/reference_graine-_test_complet.csv,courbe,n3000,reference,-,test_complet,2610
+resultats/courbe/graine456/n3000/predictions/prototype_graine456_test_200.csv,courbe,n3000,prototype,456,test_200,200
+resultats/courbe/graine456/n3000/predictions/prototype_graine456_test_complet.csv,courbe,n3000,prototype,456,test_complet,2610
+resultats/courbe/graine456/n3000/predictions/single_graine456_test_200.csv,courbe,n3000,single,456,test_200,200
+resultats/courbe/graine456/n3000/predictions/single_graine456_test_complet.csv,courbe,n3000,single,456,test_complet,2610
+resultats/courbe/graine456/n3000/predictions/reference_graine-_test_200.csv,courbe,n3000,reference,-,test_200,200
+resultats/courbe/graine456/n3000/predictions/reference_graine-_test_complet.csv,courbe,n3000,reference,-,test_complet,2610
+resultats/courbe/n6000/predictions/prototype_graine42_test_200.csv,courbe,n6000,prototype,42,test_200,200
+resultats/courbe/n6000/predictions/prototype_graine42_test_complet.csv,courbe,n6000,prototype,42,test_complet,2610
+resultats/courbe/n6000/predictions/single_graine42_test_200.csv,courbe,n6000,single,42,test_200,200
+resultats/courbe/n6000/predictions/single_graine42_test_complet.csv,courbe,n6000,single,42,test_complet,2610
+resultats/courbe/n6000/predictions/reference_graine-_test_200.csv,courbe,n6000,reference,-,test_200,200
+resultats/courbe/n6000/predictions/reference_graine-_test_complet.csv,courbe,n6000,reference,-,test_complet,2610
+resultats/courbe/graine123/n6000/predictions/prototype_graine123_test_200.csv,courbe,n6000,prototype,123,test_200,200
+resultats/courbe/graine123/n6000/predictions/prototype_graine123_test_complet.csv,courbe,n6000,prototype,123,test_complet,2610
+resultats/courbe/graine123/n6000/predictions/single_graine123_test_200.csv,courbe,n6000,single,123,test_200,200
+resultats/courbe/graine123/n6000/predictions/single_graine123_test_complet.csv,courbe,n6000,single,123,test_complet,2610
+resultats/courbe/graine123/n6000/predictions/reference_graine-_test_200.csv,courbe,n6000,reference,-,test_200,200
+resultats/courbe/graine123/n6000/predictions/reference_graine-_test_complet.csv,courbe,n6000,reference,-,test_complet,2610
+resultats/courbe/graine456/n6000/predictions/prototype_graine456_test_200.csv,courbe,n6000,prototype,456,test_200,200
+resultats/courbe/graine456/n6000/predictions/prototype_graine456_test_complet.csv,courbe,n6000,prototype,456,test_complet,2610
+resultats/courbe/graine456/n6000/predictions/single_graine456_test_200.csv,courbe,n6000,single,456,test_200,200
+resultats/courbe/graine456/n6000/predictions/single_graine456_test_complet.csv,courbe,n6000,single,456,test_complet,2610
+resultats/courbe/graine456/n6000/predictions/reference_graine-_test_200.csv,courbe,n6000,reference,-,test_200,200
+resultats/courbe/graine456/n6000/predictions/reference_graine-_test_complet.csv,courbe,n6000,reference,-,test_complet,2610
+resultats/courbe/n_complet/predictions/prototype_graine42_test_200.csv,courbe,n_complet,prototype,42,test_200,200
+resultats/courbe/n_complet/predictions/prototype_graine42_test_complet.csv,courbe,n_complet,prototype,42,test_complet,2610
+resultats/courbe/n_complet/predictions/single_graine42_test_200.csv,courbe,n_complet,single,42,test_200,200
+resultats/courbe/n_complet/predictions/single_graine42_test_complet.csv,courbe,n_complet,single,42,test_complet,2610
+resultats/courbe/n_complet/predictions/reference_graine-_test_200.csv,courbe,n_complet,reference,-,test_200,200
+resultats/courbe/n_complet/predictions/reference_graine-_test_complet.csv,courbe,n_complet,reference,-,test_complet,2610
+resultats/courbe/graine123/n_complet/predictions/prototype_graine123_test_200.csv,courbe,n_complet,prototype,123,test_200,200
+resultats/courbe/graine123/n_complet/predictions/prototype_graine123_test_complet.csv,courbe,n_complet,prototype,123,test_complet,2610
+resultats/courbe/graine123/n_complet/predictions/single_graine123_test_200.csv,courbe,n_complet,single,123,test_200,200
+resultats/courbe/graine123/n_complet/predictions/single_graine123_test_complet.csv,courbe,n_complet,single,123,test_complet,2610
+resultats/courbe/graine123/n_complet/predictions/reference_graine-_test_200.csv,courbe,n_complet,reference,-,test_200,200
+resultats/courbe/graine123/n_complet/predictions/reference_graine-_test_complet.csv,courbe,n_complet,reference,-,test_complet,2610
+resultats/courbe/graine456/n_complet/predictions/prototype_graine456_test_200.csv,courbe,n_complet,prototype,456,test_200,200
+resultats/courbe/graine456/n_complet/predictions/prototype_graine456_test_complet.csv,courbe,n_complet,prototype,456,test_complet,2610
+resultats/courbe/graine456/n_complet/predictions/single_graine456_test_200.csv,courbe,n_complet,single,456,test_200,200
+resultats/courbe/graine456/n_complet/predictions/single_graine456_test_complet.csv,courbe,n_complet,single,456,test_complet,2610
+resultats/courbe/graine456/n_complet/predictions/reference_graine-_test_200.csv,courbe,n_complet,reference,-,test_200,200
+resultats/courbe/graine456/n_complet/predictions/reference_graine-_test_complet.csv,courbe,n_complet,reference,-,test_complet,2610
+resultats/arret_anticipe/n6000/graine42/predictions/prototype_graine42_test_200.csv,arrêt anticipé,n6000,prototype,42,test_200,200
+resultats/arret_anticipe/n6000/graine42/predictions/prototype_graine42_test_complet.csv,arrêt anticipé,n6000,prototype,42,test_complet,2610
+resultats/arret_anticipe/n6000/graine42/predictions/single_graine42_test_200.csv,arrêt anticipé,n6000,single,42,test_200,200
+resultats/arret_anticipe/n6000/graine42/predictions/single_graine42_test_complet.csv,arrêt anticipé,n6000,single,42,test_complet,2610
+resultats/arret_anticipe/n6000/graine42/predictions/reference_graine-_test_200.csv,arrêt anticipé,n6000,reference,-,test_200,200
+resultats/arret_anticipe/n6000/graine42/predictions/reference_graine-_test_complet.csv,arrêt anticipé,n6000,reference,-,test_complet,2610
+resultats/arret_anticipe/n6000/graine123/predictions/prototype_graine123_test_200.csv,arrêt anticipé,n6000,prototype,123,test_200,200
+resultats/arret_anticipe/n6000/graine123/predictions/prototype_graine123_test_complet.csv,arrêt anticipé,n6000,prototype,123,test_complet,2610
+resultats/arret_anticipe/n6000/graine123/predictions/single_graine123_test_200.csv,arrêt anticipé,n6000,single,123,test_200,200
+resultats/arret_anticipe/n6000/graine123/predictions/single_graine123_test_complet.csv,arrêt anticipé,n6000,single,123,test_complet,2610
+resultats/arret_anticipe/n6000/graine123/predictions/reference_graine-_test_200.csv,arrêt anticipé,n6000,reference,-,test_200,200
+resultats/arret_anticipe/n6000/graine123/predictions/reference_graine-_test_complet.csv,arrêt anticipé,n6000,reference,-,test_complet,2610
+resultats/arret_anticipe/n6000/graine456/predictions/prototype_graine456_test_200.csv,arrêt anticipé,n6000,prototype,456,test_200,200
+resultats/arret_anticipe/n6000/graine456/predictions/prototype_graine456_test_complet.csv,arrêt anticipé,n6000,prototype,456,test_complet,2610
+resultats/arret_anticipe/n6000/graine456/predictions/single_graine456_test_200.csv,arrêt anticipé,n6000,single,456,test_200,200
+resultats/arret_anticipe/n6000/graine456/predictions/single_graine456_test_complet.csv,arrêt anticipé,n6000,single,456,test_complet,2610
+resultats/arret_anticipe/n6000/graine456/predictions/reference_graine-_test_200.csv,arrêt anticipé,n6000,reference,-,test_200,200
+resultats/arret_anticipe/n6000/graine456/predictions/reference_graine-_test_complet.csv,arrêt anticipé,n6000,reference,-,test_complet,2610
+resultats/phase2/roberta-base/graine42/predictions/prototype_graine42_test_200.csv,phase 2,roberta-base,prototype,42,test_200,200
+resultats/phase2/roberta-base/graine42/predictions/prototype_graine42_test_complet.csv,phase 2,roberta-base,prototype,42,test_complet,2610
+resultats/phase2/roberta-base/graine42/predictions/reference_graine-_test_200.csv,phase 2,roberta-base,reference,-,test_200,200
+resultats/phase2/roberta-base/graine42/predictions/reference_graine-_test_complet.csv,phase 2,roberta-base,reference,-,test_complet,2610
+resultats/phase2/roberta-base/graine123/predictions/prototype_graine123_test_200.csv,phase 2,roberta-base,prototype,123,test_200,200
+resultats/phase2/roberta-base/graine123/predictions/prototype_graine123_test_complet.csv,phase 2,roberta-base,prototype,123,test_complet,2610
+resultats/phase2/roberta-base/graine123/predictions/reference_graine-_test_200.csv,phase 2,roberta-base,reference,-,test_200,200
+resultats/phase2/roberta-base/graine123/predictions/reference_graine-_test_complet.csv,phase 2,roberta-base,reference,-,test_complet,2610
+resultats/phase2/roberta-base/graine456/predictions/prototype_graine456_test_200.csv,phase 2,roberta-base,prototype,456,test_200,200
+resultats/phase2/roberta-base/graine456/predictions/prototype_graine456_test_complet.csv,phase 2,roberta-base,prototype,456,test_complet,2610
+resultats/phase2/roberta-base/graine456/predictions/reference_graine-_test_200.csv,phase 2,roberta-base,reference,-,test_200,200
+resultats/phase2/roberta-base/graine456/predictions/reference_graine-_test_complet.csv,phase 2,roberta-base,reference,-,test_complet,2610
+resultats/phase2/qwen3-0.6b/graine42/predictions/prototype_graine42_test_200.csv,phase 2,qwen3-0.6b,prototype,42,test_200,200
+resultats/phase2/qwen3-0.6b/graine42/predictions/prototype_graine42_test_complet.csv,phase 2,qwen3-0.6b,prototype,42,test_complet,2610
+resultats/phase2/qwen3-0.6b/graine42/predictions/reference_graine-_test_200.csv,phase 2,qwen3-0.6b,reference,-,test_200,200
+resultats/phase2/qwen3-0.6b/graine42/predictions/reference_graine-_test_complet.csv,phase 2,qwen3-0.6b,reference,-,test_complet,2610
+resultats/phase2/qwen3-0.6b/graine123/predictions/prototype_graine123_test_200.csv,phase 2,qwen3-0.6b,prototype,123,test_200,200
+resultats/phase2/qwen3-0.6b/graine123/predictions/prototype_graine123_test_complet.csv,phase 2,qwen3-0.6b,prototype,123,test_complet,2610
+resultats/phase2/qwen3-0.6b/graine123/predictions/reference_graine-_test_200.csv,phase 2,qwen3-0.6b,reference,-,test_200,200
+resultats/phase2/qwen3-0.6b/graine123/predictions/reference_graine-_test_complet.csv,phase 2,qwen3-0.6b,reference,-,test_complet,2610
+resultats/phase2/qwen3-0.6b/graine456/predictions/prototype_graine456_test_200.csv,phase 2,qwen3-0.6b,prototype,456,test_200,200
+resultats/phase2/qwen3-0.6b/graine456/predictions/prototype_graine456_test_complet.csv,phase 2,qwen3-0.6b,prototype,456,test_complet,2610
+resultats/phase2/qwen3-0.6b/graine456/predictions/reference_graine-_test_200.csv,phase 2,qwen3-0.6b,reference,-,test_200,200
+resultats/phase2/qwen3-0.6b/graine456/predictions/reference_graine-_test_complet.csv,phase 2,qwen3-0.6b,reference,-,test_complet,2610
+resultats/phase2/gemma-3-1b/graine42/predictions/prototype_graine42_test_200.csv,phase 2,gemma-3-1b,prototype,42,test_200,200
+resultats/phase2/gemma-3-1b/graine42/predictions/prototype_graine42_test_complet.csv,phase 2,gemma-3-1b,prototype,42,test_complet,2610
+resultats/phase2/gemma-3-1b/graine42/predictions/reference_graine-_test_200.csv,phase 2,gemma-3-1b,reference,-,test_200,200
+resultats/phase2/gemma-3-1b/graine42/predictions/reference_graine-_test_complet.csv,phase 2,gemma-3-1b,reference,-,test_complet,2610
+resultats/phase2/gemma-3-1b/graine123/predictions/prototype_graine123_test_200.csv,phase 2,gemma-3-1b,prototype,123,test_200,200
+resultats/phase2/gemma-3-1b/graine123/predictions/prototype_graine123_test_complet.csv,phase 2,gemma-3-1b,prototype,123,test_complet,2610
+resultats/phase2/gemma-3-1b/graine123/predictions/reference_graine-_test_200.csv,phase 2,gemma-3-1b,reference,-,test_200,200
+resultats/phase2/gemma-3-1b/graine123/predictions/reference_graine-_test_complet.csv,phase 2,gemma-3-1b,reference,-,test_complet,2610
+resultats/phase2/gemma-3-1b/graine456/predictions/prototype_graine456_test_200.csv,phase 2,gemma-3-1b,prototype,456,test_200,200
+resultats/phase2/gemma-3-1b/graine456/predictions/prototype_graine456_test_complet.csv,phase 2,gemma-3-1b,prototype,456,test_complet,2610
+resultats/phase2/gemma-3-1b/graine456/predictions/reference_graine-_test_200.csv,phase 2,gemma-3-1b,reference,-,test_200,200
+resultats/phase2/gemma-3-1b/graine456/predictions/reference_graine-_test_complet.csv,phase 2,gemma-3-1b,reference,-,test_complet,2610
+resultats/phase2/gemma-3-4b/graine42/predictions/prototype_graine42_test_200.csv,phase 2,gemma-3-4b,prototype,42,test_200,200
+resultats/phase2/gemma-3-4b/graine42/predictions/prototype_graine42_test_complet.csv,phase 2,gemma-3-4b,prototype,42,test_complet,2610
+resultats/phase2/gemma-3-4b/graine42/predictions/reference_graine-_test_200.csv,phase 2,gemma-3-4b,reference,-,test_200,200
+resultats/phase2/gemma-3-4b/graine42/predictions/reference_graine-_test_complet.csv,phase 2,gemma-3-4b,reference,-,test_complet,2610
+resultats/phase4/tp_gpu/graine42/predictions/tp_graine42_test_complet.csv,TP GPU,gemma-3-12b NF4,tp,42,test_complet,2610
+resultats/phase4/ablation/A/graine42/predictions/prototype_graine42_test_200.csv,ablation A,sans pondération,prototype,42,test_200,200
+resultats/phase4/ablation/A/graine42/predictions/prototype_graine42_test_complet.csv,ablation A,sans pondération,prototype,42,test_complet,2610
+resultats/phase4/ablation/A/graine123/predictions/prototype_graine123_test_200.csv,ablation A,sans pondération,prototype,123,test_200,200
+resultats/phase4/ablation/A/graine123/predictions/prototype_graine123_test_complet.csv,ablation A,sans pondération,prototype,123,test_complet,2610
+resultats/phase4/ablation/A/graine456/predictions/prototype_graine456_test_200.csv,ablation A,sans pondération,prototype,456,test_200,200
+resultats/phase4/ablation/A/graine456/predictions/prototype_graine456_test_complet.csv,ablation A,sans pondération,prototype,456,test_complet,2610
+resultats/phase4/ablation/A/nonreg_E0_graine42/predictions/prototype_graine42_test_200.csv,ablation A,non-régression E0,prototype,42,test_200,200
+resultats/phase4/ablation/A/nonreg_E0_graine42/predictions/prototype_graine42_test_complet.csv,ablation A,non-régression E0,prototype,42,test_complet,2610
+resultats/phase4/ablation/A/nonreg_E0_graine42/predictions/reference_graine-_test_200.csv,ablation A,non-régression E0,reference,-,test_200,200
+resultats/phase4/ablation/A/nonreg_E0_graine42/predictions/reference_graine-_test_complet.csv,ablation A,non-régression E0,reference,-,test_complet,2610
+resultats/phase4/ablation/B/nonreg_E0_graine42/predictions/prototype_graine42_test_200.csv,ablation B,non-régression E0,prototype,42,test_200,200
+resultats/phase4/ablation/B/nonreg_E0_graine42/predictions/prototype_graine42_test_complet.csv,ablation B,non-régression E0,prototype,42,test_complet,2610
+resultats/phase4/ablation/B/nonreg_E0_graine42/predictions/reference_graine-_test_200.csv,ablation B,non-régression E0,reference,-,test_200,200
+resultats/phase4/ablation/B/nonreg_E0_graine42/predictions/reference_graine-_test_complet.csv,ablation B,non-régression E0,reference,-,test_complet,2610
+resultats/phase4/ablation/C/nonreg_E0_graine42/predictions/prototype_graine42_test_200.csv,ablation C,non-régression E0,prototype,42,test_200,200
+resultats/phase4/ablation/C/nonreg_E0_graine42/predictions/prototype_graine42_test_complet.csv,ablation C,non-régression E0,prototype,42,test_complet,2610
+resultats/phase4/ablation/C/nonreg_E0_graine42/predictions/reference_graine-_test_200.csv,ablation C,non-régression E0,reference,-,test_200,200
+resultats/phase4/ablation/C/nonreg_E0_graine42/predictions/reference_graine-_test_complet.csv,ablation C,non-régression E0,reference,-,test_complet,2610
+resultats/phase4/ablation/B/B1_contexte8/predictions/prototype_graine42_test_200.csv,ablation B,B1_contexte8,prototype,42,test_200,200
+resultats/phase4/ablation/B/B1_contexte8/predictions/prototype_graine42_test_complet.csv,ablation B,B1_contexte8,prototype,42,test_complet,2610
+resultats/phase4/ablation/B/B3_format_tp/predictions/prototype_graine42_test_200.csv,ablation B,B3_format_tp,prototype,42,test_200,200
+resultats/phase4/ablation/B/B3_format_tp/predictions/prototype_graine42_test_complet.csv,ablation B,B3_format_tp,prototype,42,test_complet,2610
+resultats/phase4/ablation/B/B4_pooling_moyenne/predictions/prototype_graine42_test_200.csv,ablation B,B4_pooling_moyenne,prototype,42,test_200,200
+resultats/phase4/ablation/B/B4_pooling_moyenne/predictions/prototype_graine42_test_complet.csv,ablation B,B4_pooling_moyenne,prototype,42,test_complet,2610
+resultats/phase4/ablation/B/B5_sans_kl/predictions/prototype_graine42_test_200.csv,ablation B,B5_sans_kl,prototype,42,test_200,200
+resultats/phase4/ablation/B/B5_sans_kl/predictions/prototype_graine42_test_complet.csv,ablation B,B5_sans_kl,prototype,42,test_complet,2610
+resultats/phase4/ablation/B/B6_sans_calendrier/predictions/prototype_graine42_test_200.csv,ablation B,B6_sans_calendrier,prototype,42,test_200,200
+resultats/phase4/ablation/B/B6_sans_calendrier/predictions/prototype_graine42_test_complet.csv,ablation B,B6_sans_calendrier,prototype,42,test_complet,2610
+resultats/phase4/ablation/B/B7_lora_tp/predictions/prototype_graine42_test_200.csv,ablation B,B7_lora_tp,prototype,42,test_200,200
+resultats/phase4/ablation/B/B7_lora_tp/predictions/prototype_graine42_test_complet.csv,ablation B,B7_lora_tp,prototype,42,test_complet,2610
+resultats/phase4/ablation/B/B8_reglages_tp/predictions/prototype_graine42_test_200.csv,ablation B,B8_reglages_tp,prototype,42,test_200,200
+resultats/phase4/ablation/B/B8_reglages_tp/predictions/prototype_graine42_test_complet.csv,ablation B,B8_reglages_tp,prototype,42,test_complet,2610
+resultats/phase4/ablation/C/gemma-3-1b-nf4_graine42/predictions/prototype_graine42_test_200.csv,ablation C,gemma-3-1b NF4,prototype,42,test_200,200
+resultats/phase4/ablation/C/gemma-3-1b-nf4_graine42/predictions/prototype_graine42_test_complet.csv,ablation C,gemma-3-1b NF4,prototype,42,test_complet,2610
+resultats/phase4/ablation/C/gemma-3-1b-nf4_graine42/predictions/reference_graine-_test_200.csv,ablation C,gemma-3-1b NF4,reference,-,test_200,200
+resultats/phase4/ablation/C/gemma-3-1b-nf4_graine42/predictions/reference_graine-_test_complet.csv,ablation C,gemma-3-1b NF4,reference,-,test_complet,2610
+resultats/phase1/identite_arret/predictions/prototype_graine42_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/identite_arret,prototype,42,test_200,200
+resultats/phase1/identite_arret/predictions/prototype_graine42_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/identite_arret,prototype,42,test_complet,2610
+resultats/phase1/identite_arret/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/identite_arret,reference,-,test_200,200
+resultats/phase1/identite_arret/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/identite_arret,reference,-,test_complet,2610
+resultats/phase1/identite_arret/predictions/single_graine42_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/identite_arret,single,42,test_200,200
+resultats/phase1/identite_arret/predictions/single_graine42_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/identite_arret,single,42,test_complet,2610
+resultats/phase1/mlp/predictions/prototype_graine123_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,prototype,123,test_200,200
+resultats/phase1/mlp/predictions/prototype_graine123_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,prototype,123,test_complet,2610
+resultats/phase1/mlp/predictions/prototype_graine42_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,prototype,42,test_200,200
+resultats/phase1/mlp/predictions/prototype_graine42_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,prototype,42,test_complet,2610
+resultats/phase1/mlp/predictions/prototype_graine456_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,prototype,456,test_200,200
+resultats/phase1/mlp/predictions/prototype_graine456_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,prototype,456,test_complet,2610
+resultats/phase1/mlp/predictions/single_graine123_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,single,123,test_200,200
+resultats/phase1/mlp/predictions/single_graine123_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,single,123,test_complet,2610
+resultats/phase1/mlp/predictions/single_graine42_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,single,42,test_200,200
+resultats/phase1/mlp/predictions/single_graine42_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,single,42,test_complet,2610
+resultats/phase1/mlp/predictions/single_graine456_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,single,456,test_200,200
+resultats/phase1/mlp/predictions/single_graine456_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/mlp,single,456,test_complet,2610
+resultats/phase1/nonreg_arret/predictions/prototype_graine42_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/nonreg_arret,prototype,42,test_200,200
+resultats/phase1/nonreg_arret/predictions/prototype_graine42_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/nonreg_arret,prototype,42,test_complet,2610
+resultats/phase1/nonreg_arret/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/nonreg_arret,reference,-,test_200,200
+resultats/phase1/nonreg_arret/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/nonreg_arret,reference,-,test_complet,2610
+resultats/phase1/nonreg_arret/predictions/single_graine42_test_200.csv,"contrôle (non-régression, identité, relance)",phase1/nonreg_arret,single,42,test_200,200
+resultats/phase1/nonreg_arret/predictions/single_graine42_test_complet.csv,"contrôle (non-régression, identité, relance)",phase1/nonreg_arret,single,42,test_complet,2610
+resultats/phase2/nonreg2_270m_graine42/predictions/prototype_graine42_test_200.csv,"contrôle (non-régression, identité, relance)",phase2/nonreg2_270m_graine42,prototype,42,test_200,200
+resultats/phase2/nonreg2_270m_graine42/predictions/prototype_graine42_test_complet.csv,"contrôle (non-régression, identité, relance)",phase2/nonreg2_270m_graine42,prototype,42,test_complet,2610
+resultats/phase2/nonreg2_270m_graine42/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase2/nonreg2_270m_graine42,reference,-,test_200,200
+resultats/phase2/nonreg2_270m_graine42/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase2/nonreg2_270m_graine42,reference,-,test_complet,2610
+resultats/phase2/nonreg_270m_graine42/predictions/prototype_graine42_test_200.csv,"contrôle (non-régression, identité, relance)",phase2/nonreg_270m_graine42,prototype,42,test_200,200
+resultats/phase2/nonreg_270m_graine42/predictions/prototype_graine42_test_complet.csv,"contrôle (non-régression, identité, relance)",phase2/nonreg_270m_graine42,prototype,42,test_complet,2610
+resultats/phase2/nonreg_270m_graine42/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase2/nonreg_270m_graine42,reference,-,test_200,200
+resultats/phase2/nonreg_270m_graine42/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase2/nonreg_270m_graine42,reference,-,test_complet,2610
+resultats/phase4/ablation/A/graine123/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/A/graine123,reference,-,test_200,200
+resultats/phase4/ablation/A/graine123/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/A/graine123,reference,-,test_complet,2610
+resultats/phase4/ablation/A/graine42/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/A/graine42,reference,-,test_200,200
+resultats/phase4/ablation/A/graine42/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/A/graine42,reference,-,test_complet,2610
+resultats/phase4/ablation/A/graine456/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/A/graine456,reference,-,test_200,200
+resultats/phase4/ablation/A/graine456/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/A/graine456,reference,-,test_complet,2610
+resultats/phase4/ablation/B/B1_contexte8/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B1_contexte8,reference,-,test_200,200
+resultats/phase4/ablation/B/B1_contexte8/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B1_contexte8,reference,-,test_complet,2610
+resultats/phase4/ablation/B/B3_format_tp/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B3_format_tp,reference,-,test_200,200
+resultats/phase4/ablation/B/B3_format_tp/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B3_format_tp,reference,-,test_complet,2610
+resultats/phase4/ablation/B/B4_pooling_moyenne/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B4_pooling_moyenne,reference,-,test_200,200
+resultats/phase4/ablation/B/B4_pooling_moyenne/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B4_pooling_moyenne,reference,-,test_complet,2610
+resultats/phase4/ablation/B/B5_sans_kl/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B5_sans_kl,reference,-,test_200,200
+resultats/phase4/ablation/B/B5_sans_kl/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B5_sans_kl,reference,-,test_complet,2610
+resultats/phase4/ablation/B/B6_sans_calendrier/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B6_sans_calendrier,reference,-,test_200,200
+resultats/phase4/ablation/B/B6_sans_calendrier/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B6_sans_calendrier,reference,-,test_complet,2610
+resultats/phase4/ablation/B/B7_lora_tp/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B7_lora_tp,reference,-,test_200,200
+resultats/phase4/ablation/B/B7_lora_tp/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B7_lora_tp,reference,-,test_complet,2610
+resultats/phase4/ablation/B/B8_reglages_tp/predictions/reference_graine-_test_200.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B8_reglages_tp,reference,-,test_200,200
+resultats/phase4/ablation/B/B8_reglages_tp/predictions/reference_graine-_test_complet.csv,"contrôle (non-régression, identité, relance)",phase4/ablation/B/B8_reglages_tp,reference,-,test_complet,2610

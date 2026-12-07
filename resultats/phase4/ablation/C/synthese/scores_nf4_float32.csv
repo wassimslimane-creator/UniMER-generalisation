@@ -1,0 +1,5 @@
+variante,version,exactitude,f1_pondere,macro_f1,f1_neutral,f1_joy,f1_surprise,f1_anger,f1_sadness,f1_disgust,f1_fear,part_disgust_fear,part_neutral,duree_entrainement_s,n_params_entrainables
+prototype,float32,57.701,59.733,45.005,71.422,59.336,56.672,47.393,35.523,24.786,19.9,12.146,36.207,486.272,12192391.0
+prototype,NF4,57.28,59.376,44.61,69.851,59.361,58.085,47.847,40.0,20.536,16.59,12.375,36.897,491.456,12192391.0
+reference,float32,40.958,41.315,25.532,58.544,31.472,23.986,28.086,20.23,10.606,5.797,5.824,47.165,,
+reference,NF4,41.188,41.36,25.369,59.475,30.728,22.727,26.707,20.0,13.223,4.724,4.981,48.123,,

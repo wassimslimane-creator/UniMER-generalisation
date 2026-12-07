@@ -1,0 +1,4 @@
+modele,exactitude,f1_pondere,macro_f1,f1_neutral,f1_joy,f1_surprise,f1_anger,f1_sadness,f1_disgust,f1_fear,part_disgust_fear,part_neutral
+"TP GPU (12B, moyenne, MELD complet)",62.03,60.89,42.42,79.06,59.23,57.75,37.56,19.25,22.94,21.19,15.21,55.79
+Gemma-3-4B prototypes (6 000 phrases),61.84,63.38,48.71,74.96,62.3,57.06,51.4,45.61,28.27,21.39,9.96,39.08
+Gemma-3-270M prototypes (MELD complet),56.48,58.85,43.92,69.99,58.89,56.16,47.38,36.28,22.58,16.19,13.03,35.63

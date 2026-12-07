@@ -1,0 +1,2 @@
+nonreg_E0_graine42 : début : 07/12/2026 10:56:28 | fin : 07/12/2026 11:03:24 | durée : 416 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+gemma-3-1b-nf4_graine42 : début : 07/12/2026 11:03:25 | fin : 07/12/2026 11:16:47 | durée : 802 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0

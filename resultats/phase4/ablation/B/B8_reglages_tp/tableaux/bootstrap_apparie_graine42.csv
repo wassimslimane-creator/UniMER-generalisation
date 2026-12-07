@@ -1,0 +1,3 @@
+graine_entrainement,comparaison,metrique,ecart_observe,ic95_bas,ic95_haut,part_tirages_A_gagne,part_egalite
+42,prototype - reference,exactitude,-0.24366436781609194,-0.2655268199233716,-0.2218295019157088,0.0,0.0
+42,prototype - reference,macro_f1,-0.09114710669869722,-0.11134031022585456,-0.07227525913774775,0.0,0.0

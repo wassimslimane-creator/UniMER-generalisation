@@ -1,0 +1,7 @@
+comparaison,mesure,ecart,ic_bas,ic_haut
+TP − Gemma-3-4B prototypes (6 000 phrases),exactitude,0.19,-1.73,2.15
+TP − Gemma-3-4B prototypes (6 000 phrases),f1_pondere,-2.5,-4.43,-0.64
+TP − Gemma-3-4B prototypes (6 000 phrases),macro_f1,-6.29,-8.71,-3.8
+TP − Gemma-3-270M prototypes (MELD complet),exactitude,5.56,3.6,7.59
+TP − Gemma-3-270M prototypes (MELD complet),f1_pondere,2.03,-0.0,4.06
+TP − Gemma-3-270M prototypes (MELD complet),macro_f1,-1.5,-3.92,0.99

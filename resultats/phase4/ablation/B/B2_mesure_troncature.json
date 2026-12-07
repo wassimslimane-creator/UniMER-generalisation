@@ -1,0 +1,52 @@
+{
+ "E0 | entrainement (6 000)": {
+  "n": 6000,
+  "part_sup_128": 0.17,
+  "n_sup_128": 10,
+  "mediane": 50,
+  "p99": 103,
+  "max": 155
+ },
+ "E0 | test complet (2 610)": {
+  "n": 2610,
+  "part_sup_128": 0.0,
+  "n_sup_128": 0,
+  "mediane": 51,
+  "p99": 102,
+  "max": 126
+ },
+ "exemple E0": "[CTX] He’s a keeper. How are you feeling? Oh, I’m fine. [UTT] Can I just say, I really admire what you’re doing. Just raising her all alone. [SEP]",
+ "B1 contexte 8 | entrainement (6 000)": {
+  "n": 6000,
+  "part_sup_128": 12.5,
+  "n_sup_128": 750,
+  "mediane": 78,
+  "p99": 178,
+  "max": 234
+ },
+ "B1 contexte 8 | test complet (2 610)": {
+  "n": 2610,
+  "part_sup_128": 13.1,
+  "n_sup_128": 342,
+  "mediane": 76,
+  "p99": 170,
+  "max": 222
+ },
+ "B3 format TP | entrainement (6 000)": {
+  "n": 6000,
+  "part_sup_128": 0.23,
+  "n_sup_128": 14,
+  "mediane": 56,
+  "p99": 110,
+  "max": 161
+ },
+ "B3 format TP | test complet (2 610)": {
+  "n": 2610,
+  "part_sup_128": 0.11,
+  "n_sup_128": 3,
+  "mediane": 57,
+  "p99": 109,
+  "max": 132
+ },
+ "exemple B3": "Contexte: Janice: He’s a keeper. How are you feeling? Rachel: Oh, I’m fine.\nÉnoncé: Janice: Can I just say, I really admire what you’re doing. Just raising her all alone."
+}

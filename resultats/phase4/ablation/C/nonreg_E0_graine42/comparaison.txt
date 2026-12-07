@@ -1,0 +1,5 @@
+prototype_graine42_test_200 : 200 lignes | prédictions différentes : 0 | écart max des probabilités : 0
+prototype_graine42_test_complet : 2610 lignes | prédictions différentes : 0 | écart max des probabilités : 0
+reference_graine-_test_200 : 200 lignes | prédictions différentes : 0 | écart max des probabilités : 0
+reference_graine-_test_complet : 2610 lignes | prédictions différentes : 0 | écart max des probabilités : 0
+RÉUSSI

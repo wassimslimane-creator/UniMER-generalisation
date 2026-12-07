@@ -1,0 +1,12 @@
+gemma-3-270m graine 42 : début : 06/12/2026 15:21:50 | fin : 06/12/2026 15:29:08 | durée : 438 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0
+roberta-base graine 42 : début : 06/12/2026 15:29:09 | fin : 06/12/2026 15:32:27 | durée : 198 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0
+roberta-base graine 123 : début : 06/12/2026 15:32:27 | fin : 06/12/2026 15:35:47 | durée : 200 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0
+roberta-base graine 456 : début : 06/12/2026 15:35:47 | fin : 06/12/2026 15:39:07 | durée : 200 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0
+qwen3-0.6b graine 42 : début : 06/12/2026 15:39:07 | fin : 06/12/2026 15:50:07 | durée : 660 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0
+qwen3-0.6b graine 123 : début : 06/12/2026 15:50:07 | fin : 06/12/2026 16:01:08 | durée : 661 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0
+qwen3-0.6b graine 456 : début : 06/12/2026 16:01:08 | fin : 06/12/2026 16:12:06 | durée : 658 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0
+gemma-3-1b graine 42 : début : 06/12/2026 16:12:07 | fin : 06/12/2026 16:25:51 | durée : 824 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0
+gemma-3-1b graine 123 : début : 06/12/2026 16:25:51 | fin : 06/12/2026 16:39:05 | durée : 794 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0
+gemma-3-1b graine 456 : début : 06/12/2026 16:39:05 | fin : 06/12/2026 16:52:25 | durée : 800 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0
+gemma-3-4b test mémoire 128 jetons : durée 282 s | code de sortie : 0 
+gemma-3-4b graine 42 : début : 06/12/2026 18:08:21 | fin : 06/12/2026 19:25:04 | durée : 4603 s | code de sortie : 0 | newly initialized : 0 | garde-fou : 0 | mémoire saturée : 0

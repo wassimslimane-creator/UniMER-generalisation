@@ -1,0 +1,8 @@
+nonreg_E0_graine42 : début : 07/12/2026 09:49:37 | fin : 07/12/2026 09:56:35 | durée : 418 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+B1_contexte8 : début : 07/12/2026 09:56:35 | fin : 07/12/2026 10:03:38 | durée : 423 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+B3_format_tp : début : 07/12/2026 10:03:38 | fin : 07/12/2026 10:10:38 | durée : 420 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+B4_pooling_moyenne : début : 07/12/2026 10:10:39 | fin : 07/12/2026 10:17:29 | durée : 410 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+B5_sans_kl : début : 07/12/2026 10:17:29 | fin : 07/12/2026 10:24:23 | durée : 414 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+B6_sans_calendrier : début : 07/12/2026 10:24:23 | fin : 07/12/2026 10:31:17 | durée : 414 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+B7_lora_tp : début : 07/12/2026 10:31:17 | fin : 07/12/2026 10:38:52 | durée : 455 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0
+B8_reglages_tp : début : 07/12/2026 10:38:52 | fin : 07/12/2026 10:43:29 | durée : 277 s | code de sortie : 0 | newly initialized : 0 | mémoire saturée : 0

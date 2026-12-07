@@ -1,0 +1,1 @@
+B2 (MAX_LEN 128 -> 512) non lancé : part des entrées E0 de plus de 128 jetons (tokenizer gemma-3-270m-it, jetons spéciaux compris) = 0,17 % en entraînement (10 / 6 000) et 0 % sur le test complet (0 / 2 610), sous le seuil de 1 % fixé par l'utilisateur. Mesure du 07/12/2026 : B2_mesure_troncature.json.

@@ -1,0 +1,64 @@
+configuration,emotion,f1_moyenne,f1_ecart_type,n_graines
+Référence gelée 270M (800),neutral,55.6,,1
+Référence gelée 270M (800),joy,30.9,,1
+Référence gelée 270M (800),surprise,19.4,,1
+Référence gelée 270M (800),anger,17.0,,1
+Référence gelée 270M (800),sadness,16.4,,1
+Référence gelée 270M (800),disgust,8.1,,1
+Référence gelée 270M (800),fear,2.9,,1
+Prototypes 270M (800),neutral,29.1,2.3,3
+Prototypes 270M (800),joy,30.4,3.0,3
+Prototypes 270M (800),surprise,19.6,2.8,3
+Prototypes 270M (800),anger,14.9,3.8,3
+Prototypes 270M (800),sadness,19.3,0.7,3
+Prototypes 270M (800),disgust,8.9,0.7,3
+Prototypes 270M (800),fear,3.7,0.4,3
+Référence gelée 270M (6 000),neutral,59.7,,1
+Référence gelée 270M (6 000),joy,32.5,,1
+Référence gelée 270M (6 000),surprise,26.4,,1
+Référence gelée 270M (6 000),anger,22.8,,1
+Référence gelée 270M (6 000),sadness,16.2,,1
+Référence gelée 270M (6 000),disgust,3.8,,1
+Référence gelée 270M (6 000),fear,1.6,,1
+Prototypes 270M (6 000),neutral,69.3,0.7,3
+Prototypes 270M (6 000),joy,57.9,1.4,3
+Prototypes 270M (6 000),surprise,54.8,2.1,3
+Prototypes 270M (6 000),anger,43.2,2.3,3
+Prototypes 270M (6 000),sadness,35.8,0.6,3
+Prototypes 270M (6 000),disgust,15.1,3.1,3
+Prototypes 270M (6 000),fear,15.3,0.5,3
+Prototypes RoBERTa-base (6 000),neutral,61.9,1.3,3
+Prototypes RoBERTa-base (6 000),joy,58.5,1.2,3
+Prototypes RoBERTa-base (6 000),surprise,53.2,1.3,3
+Prototypes RoBERTa-base (6 000),anger,44.2,1.2,3
+Prototypes RoBERTa-base (6 000),sadness,38.8,0.9,3
+Prototypes RoBERTa-base (6 000),disgust,18.4,2.9,3
+Prototypes RoBERTa-base (6 000),fear,13.4,0.6,3
+Prototypes Qwen3-0.6B (6 000),neutral,71.7,0.9,3
+Prototypes Qwen3-0.6B (6 000),joy,58.8,0.3,3
+Prototypes Qwen3-0.6B (6 000),surprise,57.9,1.2,3
+Prototypes Qwen3-0.6B (6 000),anger,44.6,2.2,3
+Prototypes Qwen3-0.6B (6 000),sadness,37.4,0.6,3
+Prototypes Qwen3-0.6B (6 000),disgust,22.1,0.9,3
+Prototypes Qwen3-0.6B (6 000),fear,17.2,1.8,3
+Prototypes Gemma-3-1B (6 000),neutral,71.5,0.1,3
+Prototypes Gemma-3-1B (6 000),joy,60.2,0.8,3
+Prototypes Gemma-3-1B (6 000),surprise,58.0,1.3,3
+Prototypes Gemma-3-1B (6 000),anger,46.2,1.9,3
+Prototypes Gemma-3-1B (6 000),sadness,38.6,2.8,3
+Prototypes Gemma-3-1B (6 000),disgust,24.0,1.2,3
+Prototypes Gemma-3-1B (6 000),fear,19.7,1.1,3
+"Prototypes Gemma-3-4B (6 000, graine 42)",neutral,75.0,,1
+"Prototypes Gemma-3-4B (6 000, graine 42)",joy,62.3,,1
+"Prototypes Gemma-3-4B (6 000, graine 42)",surprise,57.1,,1
+"Prototypes Gemma-3-4B (6 000, graine 42)",anger,51.4,,1
+"Prototypes Gemma-3-4B (6 000, graine 42)",sadness,45.6,,1
+"Prototypes Gemma-3-4B (6 000, graine 42)",disgust,28.3,,1
+"Prototypes Gemma-3-4B (6 000, graine 42)",fear,21.4,,1
+"TP GPU Gemma-3-12B (complet, graine 42)",neutral,79.1,,1
+"TP GPU Gemma-3-12B (complet, graine 42)",joy,59.2,,1
+"TP GPU Gemma-3-12B (complet, graine 42)",surprise,57.7,,1
+"TP GPU Gemma-3-12B (complet, graine 42)",anger,37.6,,1
+"TP GPU Gemma-3-12B (complet, graine 42)",sadness,19.2,,1
+"TP GPU Gemma-3-12B (complet, graine 42)",disgust,22.9,,1
+"TP GPU Gemma-3-12B (complet, graine 42)",fear,21.2,,1
